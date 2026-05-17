@@ -1,17 +1,25 @@
-# notes_app
+# 📝 Notes App
 
-A new Flutter project.
+A cross-platform notes app built with Flutter as part of my App Development internship at ScholarX.
 
-## Getting Started
+## ✨ Features
+- Add notes with a title and description
+- View all your notes in a clean list
+- Delete notes with one tap
 
-This project is a starting point for a Flutter application.
+## 🛠️ Built With
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Getting Started
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. Clone the repo
+   git clone https://github.com/Sreyahrishi23/notes-app.git
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+2. Install dependencies
+   flutter pub get
+3. Run the app
+   flutter run
+
+## 👩‍💻 Author
+Sreya Hrishikesh
